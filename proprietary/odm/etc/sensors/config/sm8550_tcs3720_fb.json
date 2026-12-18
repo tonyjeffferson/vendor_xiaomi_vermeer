@@ -28,7 +28,7 @@
       ".config":{
         "owner": "sns_tcs3720_fb",
         "is_dri":{ "type": "int", "ver": "0",
-          "data": "0"
+          "data": "1"
         },
         "hw_id":{ "type": "int", "ver": "0",
           "data": "0"
