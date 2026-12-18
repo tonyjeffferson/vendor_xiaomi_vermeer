@@ -2,7 +2,7 @@
     "Cct": {
         "cwbInfo": {
             "Radius": "30,30,30,30,60,60,60,60,120,120,120,120,5,10,30",
-            "Center": "889,161",
+            "Center": "892,154",
             "PowPara":"2.2,2.2"
         },
         "panel_Info_cali_ori": {
@@ -259,7 +259,7 @@
     "collectAls": {
         "cwbInfo": {
             "Radius": "30,30,30,30,60,60,60,60,120,120,120,120,5,10,30",
-            "Center": "889,161",
+            "Center": "892,154",
             "PowPara":"2.2,2.2"
         },
         "setBrightness": {
